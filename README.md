@@ -94,6 +94,19 @@ Landing page and Arabic admin dashboard for a Saudi booking app for chalets, res
 
 **[Live demo →](https://zabnh.framecasts.com)** · **[Source code](https://github.com/Haleem-rafat/zabnh)**
 
+### Ezaha
+
+Provider dashboard for a Saudi app that rents out waste containers. Container companies manage their fleet by size, answer new requests with a price offer, then mark each order delivered and picked up, and follow their payouts and reviews. My second project at Spiritude.
+
+<a href="https://ezaha.framecasts.com"><img src="assets/ezaha.jpg" alt="Ezaha provider dashboard: orders table with search, status tabs and order actions" width="100%"></a>
+
+- The live demo runs on a mock API with the same response shapes as the real backend, and order actions move each order to its next stage.
+- Six order tabs with search by ID, name or phone, filters by status, size and date, plus English / Arabic with full RTL.
+
+`React` `Tailwind CSS` `Semantic UI` `Formik` `Yup` `axios`
+
+**[Live demo →](https://ezaha.framecasts.com)** · **[Source code](https://github.com/Haleem-rafat/ezaha)**
+
 ## Experience
 
 <picture>
@@ -114,6 +127,7 @@ Landing page and Arabic admin dashboard for a Saudi booking app for chalets, res
 
 - Built **[Fundr](https://getfundr.ai/)**, a GCC fundraising platform, with a dnd kit Kanban board and large dynamic forms using React Hook Form and Yup.
 - Built **Allatre**, an e-commerce bidding platform with Firebase OAuth, Socket.IO chat and Stripe payments.
+- Built **[Ezaha](https://ezaha.framecasts.com)**, my second project at the company: the dashboard waste-container providers use to send offers and run deliveries and pickups.
 - Designed and built **[Zabnh Admin](https://zabnh.framecasts.com)**, a full admin dashboard, on my own.
 - Moved data fetching from `useEffect` to React Query and SWR to cut re-renders, and added multi-language support with i18next.
 
