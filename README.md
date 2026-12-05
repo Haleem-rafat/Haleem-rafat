@@ -81,6 +81,19 @@ A mobile car wash platform: customers book a wash, a biker comes to the car, and
 
 **[Source code →](https://github.com/Haleem-rafat/kleano)** · **[Biker app](https://github.com/Haleem-rafat/kleano/tree/main/biker-app)**
 
+### Zabnh
+
+Landing page and Arabic admin dashboard for a Saudi booking app for chalets, rest houses and camps. Admins review new hosts and listings, manage cities and categories, pay hosts out and answer them in chat.
+
+<a href="https://zabnh.framecasts.com"><img src="assets/zabnh.jpg" alt="Zabnh admin overview: income, users, units, monthly bookings and units per city" width="100%"></a>
+
+- The live demo runs on a mock API that returns the same shapes as the real backend, so every page works without a server.
+- Overview page with a monthly bookings chart, and a sidebar highlight that flows between links like a drop of water.
+
+`React` `Tailwind CSS` `Semantic UI` `Formik` `Yup` `axios`
+
+**[Live demo →](https://zabnh.framecasts.com)** · **[Source code](https://github.com/Haleem-rafat/zabnh)**
+
 ## Experience
 
 <picture>
@@ -101,7 +114,7 @@ A mobile car wash platform: customers book a wash, a biker comes to the car, and
 
 - Built **[Fundr](https://getfundr.ai/)**, a GCC fundraising platform, with a dnd kit Kanban board and large dynamic forms using React Hook Form and Yup.
 - Built **Allatre**, an e-commerce bidding platform with Firebase OAuth, Socket.IO chat and Stripe payments.
-- Designed and built **Zabnh Admin**, a full admin dashboard, on my own.
+- Designed and built **[Zabnh Admin](https://zabnh.framecasts.com)**, a full admin dashboard, on my own.
 - Moved data fetching from `useEffect` to React Query and SWR to cut re-renders, and added multi-language support with i18next.
 
 ## My 2026 in code
